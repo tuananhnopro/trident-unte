@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "tridentutil",
+  "version": "${version}",
+  "name": "Trident Util",
+  "description": "Dùng trident ngoài nước (riptide) và giảm thời gian nạp. Tách từ module Trident Util của Anubis (GPL-3.0).",
+  "authors": ["Tách từ Anubis (4ldenz)"],
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "mixins": [
+    { "config": "tridentutil.mixins.json", "environment": "client" }
+  ],
+  "entrypoints": {
+    "client": ["net.tridentutil.TridentUtilMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
